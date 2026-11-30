@@ -1,0 +1,20 @@
+# Data (too large for GitHub)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Secrets
+kaggle.json
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Models and OS/editor files
+models/*.pkl
+.DS_Store
+.vscode/settings.json
