@@ -1,0 +1,91 @@
+{
+  "dataset": {
+    "total_filtered_rows": 2770409,
+    "train_fit_rows": 2645779,
+    "train_fit_fraud": 5561,
+    "baseline_sample_rows": 205561,
+    "val_rows": 81080,
+    "val_fraud": 1052,
+    "test_rows": 43550,
+    "test_fraud": 1600
+  },
+  "target_precision": 0.9,
+  "best_model": "random_forest",
+  "best_threshold": 0.463006307381937,
+  "models": {
+    "logistic_regression": {
+      "validation": {
+        "pr_auc": 0.8962000140298484,
+        "threshold": 0.940086064298822,
+        "precision_at_threshold": 0.9007803790412486,
+        "recall_at_threshold": 0.7680608365019012,
+        "met_precision_target": true
+      },
+      "test": {
+        "pr_auc": 0.9298364780568918,
+        "precision": 0.9496459480723839,
+        "recall": 0.754375,
+        "confusion_matrix": {
+          "tn": 41886,
+          "fp": 64,
+          "fn": 393,
+          "tp": 1207
+        }
+      }
+    },
+    "random_forest": {
+      "validation": {
+        "pr_auc": 0.9999981962612102,
+        "threshold": 0.463006307381937,
+        "precision_at_threshold": 0.9981024667931688,
+        "recall_at_threshold": 1.0,
+        "met_precision_target": true
+      },
+      "test": {
+        "pr_auc": 0.999999609618988,
+        "precision": 0.9993753903810119,
+        "recall": 1.0,
+        "confusion_matrix": {
+          "tn": 41949,
+          "fp": 1,
+          "fn": 0,
+          "tp": 1600
+        }
+      }
+    },
+    "xgboost": {
+      "validation": {
+        "pr_auc": 0.9999470957260173,
+        "threshold": 0.0007227733731269836,
+        "precision_at_threshold": 0.9443447037701975,
+        "recall_at_threshold": 1.0,
+        "met_precision_target": true
+      },
+      "test": {
+        "pr_auc": 1.0,
+        "precision": 0.9714632665452337,
+        "recall": 1.0,
+        "confusion_matrix": {
+          "tn": 41903,
+          "fp": 47,
+          "fn": 0,
+          "tp": 1600
+        }
+      }
+    }
+  },
+  "best_model_feature_importance": {
+    "errorBalanceOrig": 0.32205426129188763,
+    "amtToBalance": 0.29230038878406733,
+    "oldbalanceOrg": 0.12027550063230363,
+    "origEmptied": 0.08994243137998743,
+    "newbalanceOrig": 0.04719609346721275,
+    "newbalanceDest": 0.03598723599363811,
+    "errorBalanceDest": 0.028049131454085476,
+    "amount": 0.019950746840583112,
+    "oldbalanceDest": 0.016428197835297257,
+    "hour": 0.013891190844208605,
+    "destWasEmpty": 0.009969057500333693,
+    "type_TRANSFER": 0.003955763976394905
+  }
+}
